@@ -1,0 +1,1 @@
+loadstring(game:HttpGet("https://raw.githubusercontent.com/highlightgjj/subnoat-helper/main/script.lua"))()
